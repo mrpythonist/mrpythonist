@@ -137,11 +137,12 @@ Plus: stronger system design and fundamentals, and meaningful open-source contri
 
 ---
 
-### 📊 GitHub
+
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrpythonist&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FACC15&icon_color=FACC15&text_color=E5E7EB" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrpythonist&langs_count=8&hide_border=true&bg_color=0d1117&title_color=FACC15&text_color=E5E7EB&layout=compact" alt="Top languages" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=mrpythonist&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FACC15&icon_color=FACC15&text_color=E5E7EB" alt="GitHub stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrpythonist&langs_count=8&hide_border=true&bg_color=0d1117&title_color=FACC15&text_color=E5E7EB&layout=compact" alt="Top languages" />
 </p>
 
 <p align="center">
