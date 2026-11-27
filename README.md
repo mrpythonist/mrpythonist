@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=190&section=header&text=Muhammad%20Aqib&fontSize=54&fontColor=FACC15&animation=fadeIn&fontAlignY=36&desc=Remote%20Full-Stack%20%2F%20Backend%20Engineer&descAlignY=58&descAlign=50)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=190&section=header&text=Muhammad%20Aqib&fontSize=54&fontColor=FACC15&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%2F%20Full-Stack%20Developer&descAlignY=58&descAlign=50)
 
 ![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FACC15&center=true&vCenter=true&width=650&lines=I+build+APIs+that+survive+production.;Clean+architecture.+Real+systems.+No+fluff.;Backend-first.+Full-stack+when+it+counts.)
 
